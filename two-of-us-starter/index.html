@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4eadb" />
+  <title>Two of Us — A life built by two</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand-mark">♡</div>
+      <div class="brand">
+        <strong>TWO OF US</strong>
+        <span>A life built by two</span>
+      </div>
+      <div class="top-spacer"></div>
+      <div class="coin-pill">✦ <span>120</span></div>
+      <button class="icon-button" id="helpButton" aria-label="Help">?</button>
+    </header>
+
+    <main>
+      <section class="world-heading">
+        <div>
+          <p class="eyebrow">YOUR LITTLE WORLD</p>
+          <h1>The beginning of <em>forever.</em></h1>
+          <p class="subheading">A home is made of little things, done together.</p>
+        </div>
+        <div class="weather-pill">☀️ <span>Sunny day</span></div>
+      </section>
+
+      <section class="scene-shell" aria-label="Interactive 3D house">
+        <div class="scene-topline">
+          <span id="viewLabel">WHOLE HOUSE</span>
+          <span class="live-dot"></span>
+          <span class="scene-hint">Drag to look around · Pinch to zoom</span>
+        </div>
+        <div id="scene"></div>
+        <div class="scene-bottom">
+          <button class="scene-control" id="homeView">⌂ <span>Whole home</span></button>
+          <button class="scene-control" id="roomView">▦ <span>Room view</span></button>
+          <button class="scene-control" id="resetView" aria-label="Reset camera">↺</button>
+        </div>
+        <div class="scene-loading" id="loading">Preparing your little home…</div>
+      </section>
+
+      <section class="room-strip">
+        <div class="section-heading">
+          <div><p class="eyebrow">EXPLORE YOUR HOME</p><h2>Little corners</h2></div>
+          <span class="tiny-note">Tap a room</span>
+        </div>
+        <div class="room-cards" id="roomCards">
+          <button class="room-card active" data-room="home"><span>⌂</span><b>All rooms</b></button>
+          <button class="room-card" data-room="living"><span>🛋️</span><b>Living</b></button>
+          <button class="room-card" data-room="kitchen"><span>🍲</span><b>Kitchen</b></button>
+          <button class="room-card" data-room="bedroom"><span>🛏️</span><b>Bedroom</b></button>
+          <button class="room-card" data-room="bathroom"><span>🫧</span><b>Bathroom</b></button>
+          <button class="room-card" data-room="nursery"><span>🧸</span><b>Nursery</b></button>
+        </div>
+      </section>
+
+      <section class="welcome-card">
+        <div class="welcome-icon">🌱</div>
+        <div>
+          <p class="eyebrow">A NOTE FOR YOUR FUTURE</p>
+          <h2>Every family starts somewhere.</h2>
+          <p>Your nursery is waiting for the day you both decide your home is ready for a new little heartbeat.</p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item selected"><span>⌂</span>World</button>
+      <button class="nav-item" data-soon="Family"><span>♡</span>Family</button>
+      <button class="nav-item" data-soon="Market"><span>🛍</span>Market</button>
+      <button class="nav-item" data-soon="Life"><span>✧</span>Life</button>
+      <button class="nav-item" data-soon="Memories"><span>▤</span>Memories</button>
+    </nav>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
