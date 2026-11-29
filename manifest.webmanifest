@@ -1,0 +1,9 @@
+{
+  "name": "Two of Us",
+  "short_name": "Two of Us",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4eee5",
+  "theme_color": "#f4eee5",
+  "description": "A cozy shared-life world built by two."
+}
